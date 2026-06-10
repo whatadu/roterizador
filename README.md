@@ -5,7 +5,7 @@ Ferramenta de roteização de entregas — calcula rotas otimizadas para frotas 
 ## Funcionalidades
 
 - Cadastro de pontos de entrega
-- Calculo de rota otimizada (menor distancia)
+- Cálculo de rota otimizada (menor distância)
 - Exportação de rotas em formato JSON
 
 ## Instalação
